@@ -1,0 +1,1 @@
+HashJoin(t1 t2)NestLoop(t2 t1)

@@ -1,0 +1,5 @@
+/*+
+DisableIndex(pt2_1_1 pt2_1_1_c1_c2_idx)
+DisableIndex(pt2_1_6 pt2_1_6_c1_c2_idx)
+*/
+EXPLAIN (COSTS OFF) SELECT * FROM disable_index.pt2 WHERE c1 IN (1, 101, 201);

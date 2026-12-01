@@ -1,0 +1,4 @@
+Set 	
+	 (enable_indexscan"off") 	
+	 Set 	
+	 (enable_bitmapscan"off")

@@ -1,0 +1,2 @@
+DisableIndex(t1 t1_pkey)
+NoIndexScan(t1)
