@@ -1,0 +1,9 @@
+project: savantenvs/pg_hint_plan
+target: fuzz_sql
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sql/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_sql
+    libfuzzer: true
+    timeout: 10

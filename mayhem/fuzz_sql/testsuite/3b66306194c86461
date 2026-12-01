@@ -1,0 +1,5 @@
+/*+SeqScan("tT()"" 	
+Setあ")*/
+EXPLAIN (COSTS false) SELECT * FROM s1.t1 "tT()"" 	
+Setあ" WHERE "tT()"" 	
+Setあ".c1 = 1;

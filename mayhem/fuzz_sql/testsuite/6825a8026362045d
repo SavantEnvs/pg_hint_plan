@@ -1,0 +1,3 @@
+SELECT explain_filter('
+/*+Rows(t1 t2 #1)*/
+EXPLAIN SELECT * FROM tm1 t1, tm1 t2 WHERE t1.c1 = t2.c1;

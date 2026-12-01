@@ -1,0 +1,4 @@
+execute 'explain (costs false) with test /*+ MergeJoin(t1 t2) */
+    as (select ' || level || ' val)
+    select t1.val from test t1, test t2 where t1.val = t2.val;'
+    into c;

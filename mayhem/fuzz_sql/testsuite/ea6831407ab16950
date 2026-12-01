@@ -1,0 +1,2 @@
+/*+BitmapScan(t1)*/
+EXPLAIN (COSTS false) EXECUTE p1;

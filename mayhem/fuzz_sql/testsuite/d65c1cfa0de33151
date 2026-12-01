@@ -1,0 +1,3 @@
+SELECT hypopg_explain('
+EXPLAIN (COSTS OFF) SELECT /*+ DisableIndex(hypopg_t1 hypopg_t1_a_idx) */
+  FROM hypopg_t1 WHERE a = 3 AND b = 4');
