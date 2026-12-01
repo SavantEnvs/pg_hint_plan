@@ -1,0 +1,2 @@
+/*+ DisableIndex(t1 t1_i1) */
+EXPLAIN (COSTS false) SELECT * FROM disable_index.t1 WHERE c1 = 1;
